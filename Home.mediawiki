@@ -75,3 +75,10 @@ SCRUM Meeting 10: 12/4/2019, from 08:46 hours to 08:52 hours EST -->
 *Sabir: Started to work on Dash Board UI (Home Page) today. NOTIFIED: we are not working on Super Badges, Project 1 ONLY until time permits for the Security Super Badge to be worked on;
 *Keaton: I updated the READ_ME file on Github to explain a brief overview of the pages and functionality of app, Brady informed me that "specialization", "language", and "gender" for Doctor selection needs to be drop down menus selections for the Customer User, I pushed code for the Search Page (Appointments UI) to my branch (the code is bad though...);
 END of NOTES for SCRUM meeting 12/4/2019
+
+SCRUM Meeting 11: 12/5/2019, from 09:02 hours to 09:10 hours EST -->
+*Brady: Trello Board updated, assisted everyone with Github (again), worked on Community Users Login Page;
+*Rabia: Trying to insert data through registration page, Problems with accessing the Account User, Worked on Login Page, she confirmed she was at least able to push her code for the UI Registration Page onto Github;
+*Sabir: working on Dashboard Home Page UI, he has not pushed any code to the Github so far, (NOTE: Update, Sabir has pushed his code for the Dashboard Home Page UI as of 12/8/2019;
+*Keaton: I pushed my latest code for the Search Page UI drop down menus onto Github;
+END of NOTES for SCRUM meeting 12/5/2019
